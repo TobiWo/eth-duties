@@ -1,6 +1,6 @@
 [project]
 name = "eth-duties"
-version = "v0.8.0"
+version = "v0.9.0"
 description = "Log upcoming validator duties to the console."
 authors = [{ name = "Tobias Wohland", email = "Tobias.Wohland@gmail.com" }]
 license = "MIT"
